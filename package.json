@@ -1,24 +1,14 @@
 {
-  "name": "com.bustedbunny.mvvmtoolkit",
-  "version": "1.0.0-pre.16",
-  "displayName": "Model-View-ViewModel Toolkit",
+  "name": "com.aberro.unitymvvmtoolkit",
+  "version": "0.0.1",
+  "displayName": "MVVM Toolkit for Unity",
   "description": "This package brings MVVM to Unity UI Toolkit.",
-  "unity": "2022.2",
-  "unityRelease": "1f1",
+  "unity": "6000.2",
+  "unityRelease": "2f1",
   "dependencies": {
-    "com.unity.localization": "1.4.3",
-    "com.unity.collections": "1.2.4",
-    "com.cysharp.unitask": "2.3.3"
   },
-  "samples": [
-    {
-      "displayName": "Sample View",
-      "description": "Simple view featuring most of this package has to offer.",
-      "path": "Samples~/SampleView"
-    }
-  ],
   "author": {
-    "name": "bustedbunny",
-    "email": "bustedbunny@bk.ru"
+    "name": "aberro",
+    "email": "aberroarman@gmail.com"
   }
 }
