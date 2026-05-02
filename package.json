@@ -5,10 +5,9 @@
   "description": "This package brings MVVM to Unity UI Toolkit.",
   "unity": "6000.2",
   "unityRelease": "2f1",
-  "dependencies": {
-  },
   "author": {
     "name": "aberro",
     "email": "aberroarman@gmail.com"
-  }
+  },
+  "hideInEditor": false
 }

@@ -1,0 +1,20 @@
+{
+    "name": "UnityMVVMToolkit.Editor",
+    "rootNamespace": "UnityEngine.MVVMToolkit.Editor",
+    "references": [
+        "GUID:a6cbbbea09a404845aaa2e6620797d69"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [
+        ""
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
